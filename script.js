@@ -1,6 +1,6 @@
  
       (function () {
-        emailjs.init("PFE-A9MnIjsAQSCnw");
+        emailjs.init("");
       })();
  
 
@@ -22,8 +22,8 @@
     sendBtn.disabled = true;
 
     emailjs.send(
-      "service_xxmoyfo",
-      "template_6dk677k",
+      "your Service ID",
+      "your Template ID",
       {
         name: name,
         message: message,
@@ -49,4 +49,5 @@
       sendBtn.disabled = false;
     });
   });
+
  
